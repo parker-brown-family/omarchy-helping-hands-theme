@@ -4,6 +4,14 @@ A dark Omarchy theme. Brown rooms, lamplight, polished steel and one red eye.
 
 ![A huge polished machine with a red eye leans over a laughing man in the front row, with a small Terminal Delight window, the palette card and a system monitor in dark brown and red](preview.png)
 
+![The machine behind the front row bends down over the laughing man](https://raw.githubusercontent.com/parker-brown-family/omarchy-helping-hands-theme/4e458095efd77250bb1f0270b9e5414e92685608/film-1.webp)
+
+The front row opens with this film: the machine bends down over the man.
+
+![A lamp comes on and the window shows a machine's reflection over the city](https://raw.githubusercontent.com/parker-brown-family/omarchy-helping-hands-theme/4e458095efd77250bb1f0270b9e5414e92685608/film-2.webp)
+
+The dark window opens with this one: the lamp comes on and he sees the reflection.
+
 ## Install
 
 ```
