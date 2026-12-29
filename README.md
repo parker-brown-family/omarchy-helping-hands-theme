@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. Brown rooms, lamplight, polished steel and one red eye.
 
-![A huge polished machine with a red eye leans over a laughing man in the front row, with a code file, a file list and a system monitor in dark brown and red](preview.png)
+![A huge polished machine with a red eye leans over a laughing man in the front row, with the palette card and a small system monitor in dark brown and red](preview.png)
 
 ## Install
 
